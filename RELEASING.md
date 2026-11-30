@@ -1,5 +1,3 @@
-Maintainer notes for publishing `@sohampatwardhan/rakuten-mcp` to npm.
-
 # Releasing
 
 Maintainer notes for publishing `@sohampatwardhan/rakuten-mcp` to npm.
