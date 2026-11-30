@@ -1,0 +1,216 @@
+{
+  "data": {
+    "viewer": {
+      "__typename": "UnauthenticatedViewer",
+      "topic": {
+        "id": "16867",
+        "items": {
+          "pageInfo": {
+            "hasNextPage": false,
+            "hasPreviousPage": false,
+            "startCursor": "dG9waWMxNjg2Ny0xLTA=",
+            "endCursor": "dG9waWMxNjg2Ny0yLTE="
+          },
+          "edges": [
+            {
+              "node": {
+                "itemData": {
+                  "id": "25569",
+                  "merchantname_text": "Amazon Business",
+                  "currentreward_rewardtext": "$50 Cash Back",
+                  "previousreward_rewardtext": "was $10",
+                  "image_ctaurl": "https://www.rakuten.com/shop/amazonbusiness",
+                  "image_imageurl": "https://static.rakuten.com/img/store/25569/amazon-business-mark-inverse-1color-25569@4x-1.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": true,
+                      "reward_amount": 50.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "$50.00 Cash Back",
+                      "reward_type": "Fixed",
+                      "store_id": 25569
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "itemData": {
+                  "id": "22150",
+                  "merchantname_text": "Amazon Music",
+                  "currentreward_rewardtext": "$15 Cash Back",
+                  "previousreward_rewardtext": "was $4",
+                  "image_ctaurl": "https://www.rakuten.com/shop/amazonmusic",
+                  "image_imageurl": "https://static.rakuten.com/img/store/22150/amazon-music-mark-fullcolor-22140@4x.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": true,
+                      "reward_amount": 15.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "$15.00 Cash Back",
+                      "reward_type": "Fixed",
+                      "store_id": 22150
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "topicData": {
+          "filter": {
+            "category": {
+              "filterItems": [
+                {
+                  "itemData": {
+                    "name": "All",
+                    "value": "",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Clothing",
+                    "value": "2",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Electronics",
+                    "value": "651",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Beauty & Wellness",
+                    "value": "10",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Toys & Games",
+                    "value": "738",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Shoes",
+                    "value": "465",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Accessories",
+                    "value": "662",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Travel & Vacations",
+                    "value": "54",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Food, Drinks & Restaurants",
+                    "value": "3",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Home & Garden",
+                    "value": "736",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Pets",
+                    "value": "737",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Gifts, Flowers & Parties",
+                    "value": "734",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Business Supplies & Services",
+                    "value": "35",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Baby & Toddler",
+                    "value": "516",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Sports, Outdoors & Fitness",
+                    "value": "9",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Experiences",
+                    "value": "680",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Subscription Boxes & Services",
+                    "value": "1815",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Auto & Tires",
+                    "value": "731",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Banking & Finance Tools",
+                    "value": "1938",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Digital Services & Streaming",
+                    "value": "1822",
+                    "valid": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

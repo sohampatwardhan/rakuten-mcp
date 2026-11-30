@@ -1,0 +1,68 @@
+{
+  "name": "@sohampatwardhan/rakuten-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial read-only MCP server for public Rakuten cash back rates by store",
+  "type": "module",
+  "license": "MIT",
+  "author": "Soham Patwardhan",
+  "homepage": "https://github.com/sohampatwardhan/rakuten-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sohampatwardhan/rakuten-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sohampatwardhan/rakuten-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "rakuten",
+    "cashback",
+    "shopping"
+  ],
+  "bin": {
+    "rakuten-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "eslint --max-warnings 0 src test vitest.config.ts",
+    "smoke": "node dist/cli.js --help",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "^10.14.0",
+    "eslint-plugin-tsdoc": "^0.5.4",
+    "tsx": "^4.23.15",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.72.1",
+    "vitest": "^5.0.5"
+  }
+}

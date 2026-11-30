@@ -1,0 +1,264 @@
+{
+  "data": {
+    "viewer": {
+      "__typename": "UnauthenticatedViewer",
+      "topic": {
+        "id": "16867",
+        "items": {
+          "pageInfo": {
+            "hasNextPage": false,
+            "hasPreviousPage": false,
+            "startCursor": "dG9waWMxNjg2Ny0xLTA=",
+            "endCursor": "dG9waWMxNjg2Ny00LTM="
+          },
+          "edges": [
+            {
+              "node": {
+                "itemData": {
+                  "id": "10845",
+                  "merchantname_text": "Ray-Ban",
+                  "currentreward_rewardtext": "Up to 25% Cash Back",
+                  "previousreward_rewardtext": "was 4%",
+                  "image_ctaurl": "https://www.rakuten.com/shop/ray-ban",
+                  "image_imageurl": "https://static.rakuten.com/img/store/10845/rayban-mark-fullcolor-10845@4x.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": true,
+                      "reward_amount": 25.0,
+                      "reward_show_up_to": true,
+                      "reward_text": "Up to 25.00% Cash Back",
+                      "reward_type": "Percentage",
+                      "store_id": 10845
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "itemData": {
+                  "id": "25361",
+                  "merchantname_text": "Caliray",
+                  "currentreward_rewardtext": "8% Cash Back",
+                  "previousreward_rewardtext": "was 4%",
+                  "image_ctaurl": "https://www.rakuten.com/shop/caliray",
+                  "image_imageurl": "https://static.rakuten.com/img/store/25361/caliray-mark-fullcolor-25361@4x.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": false,
+                      "reward_amount": 8.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "8.00% Cash Back",
+                      "reward_type": "Percentage",
+                      "store_id": 25361
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "itemData": {
+                  "id": "14926",
+                  "merchantname_text": "Raymour & Flanigan",
+                  "currentreward_rewardtext": "3% Cash Back",
+                  "previousreward_rewardtext": "was 2%",
+                  "image_ctaurl": "https://www.rakuten.com/shop/raymourflanigan",
+                  "image_imageurl": "https://static.rakuten.com/img/store/14926/raymourandflanigan-mark-fullcolor-14926@4x-082125.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": false,
+                      "reward_amount": 3.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "3.00% Cash Back",
+                      "reward_type": "Percentage",
+                      "store_id": 14926
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "itemData": {
+                  "id": "18727",
+                  "merchantname_text": "Felix Gray",
+                  "currentreward_rewardtext": "2% Cash Back",
+                  "previousreward_rewardtext": null,
+                  "image_ctaurl": "https://www.rakuten.com/shop/felixgray",
+                  "image_imageurl": "https://static.rakuten.com/img/store/18727/felixgray-mark-fullcolor-18727@4x.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": false,
+                      "reward_amount": 2.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "2.00% Cash Back",
+                      "reward_type": "Percentage",
+                      "store_id": 18727
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "topicData": {
+          "filter": {
+            "category": {
+              "filterItems": [
+                {
+                  "itemData": {
+                    "name": "All",
+                    "value": "",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Clothing",
+                    "value": "2",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Electronics",
+                    "value": "651",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Beauty & Wellness",
+                    "value": "10",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Toys & Games",
+                    "value": "738",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Shoes",
+                    "value": "465",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Accessories",
+                    "value": "662",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Travel & Vacations",
+                    "value": "54",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Food, Drinks & Restaurants",
+                    "value": "3",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Home & Garden",
+                    "value": "736",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Pets",
+                    "value": "737",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Gifts, Flowers & Parties",
+                    "value": "734",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Business Supplies & Services",
+                    "value": "35",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Baby & Toddler",
+                    "value": "516",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Sports, Outdoors & Fitness",
+                    "value": "9",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Experiences",
+                    "value": "680",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Subscription Boxes & Services",
+                    "value": "1815",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Auto & Tires",
+                    "value": "731",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Banking & Finance Tools",
+                    "value": "1938",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Digital Services & Streaming",
+                    "value": "1822",
+                    "valid": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
