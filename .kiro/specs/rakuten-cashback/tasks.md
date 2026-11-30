@@ -2,9 +2,9 @@
 
 - [x] Record requirements and the live catalog checks in this spec
 - [x] Add CI (build, typecheck, fixture tests, no network) and the npm trusted-publishing workflow
-- [ ] Implement the rate-limited, cached topic client and the five read-only tools
-- [ ] Cover parse, cache, gate, client, and MCP tools with recorded fixtures
-- [ ] Document install, tools, caveats, polite use, and the MIT license
+- [x] Implement the rate-limited, cached topic client and the five read-only tools
+- [x] Cover parse, cache, gate, client, and MCP tools with recorded fixtures
+- [x] Document install, tools, caveats, polite use, and the MIT license
 
 Live checks that informed the tasks:
 

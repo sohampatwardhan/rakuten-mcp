@@ -1,0 +1,216 @@
+{
+  "data": {
+    "viewer": {
+      "__typename": "UnauthenticatedViewer",
+      "topic": {
+        "id": "16867",
+        "items": {
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "startCursor": "dG9waWMxNjg2Ny0xLTA=",
+            "endCursor": "dG9waWMxNjg2Ny0zNi0zNQ=="
+          },
+          "edges": [
+            {
+              "node": {
+                "itemData": {
+                  "id": "10846",
+                  "merchantname_text": "Stuart Weitzman",
+                  "currentreward_rewardtext": "25% Cash Back",
+                  "previousreward_rewardtext": "was 2%",
+                  "image_ctaurl": "https://www.rakuten.com/shop/stuartweitzman",
+                  "image_imageurl": "https://static.rakuten.com/img/store/10846/stuartweitzman-mark-fullcolor-10846@4x_091025.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": false,
+                      "reward_amount": 25.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "25.00% Cash Back",
+                      "reward_type": "Percentage",
+                      "store_id": 10846
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "itemData": {
+                  "id": "25614",
+                  "merchantname_text": "MOTF",
+                  "currentreward_rewardtext": "20% Cash Back",
+                  "previousreward_rewardtext": "was 3%",
+                  "image_ctaurl": "https://www.rakuten.com/shop/shopmotf",
+                  "image_imageurl": "https://static.rakuten.com/img/store/25614/motf-mark-fullcolor-25614@4x.png"
+                },
+                "payloads": [
+                  {
+                    "payload": {
+                      "is_tiered": false,
+                      "reward_amount": 20.0,
+                      "reward_show_up_to": false,
+                      "reward_text": "20.00% Cash Back",
+                      "reward_type": "Percentage",
+                      "store_id": 25614
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "topicData": {
+          "filter": {
+            "category": {
+              "filterItems": [
+                {
+                  "itemData": {
+                    "name": "All",
+                    "value": "",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Clothing",
+                    "value": "2",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Electronics",
+                    "value": "651",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Beauty & Wellness",
+                    "value": "10",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Toys & Games",
+                    "value": "738",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Shoes",
+                    "value": "465",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Accessories",
+                    "value": "662",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Travel & Vacations",
+                    "value": "54",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Food, Drinks & Restaurants",
+                    "value": "3",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Home & Garden",
+                    "value": "736",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Pets",
+                    "value": "737",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Gifts, Flowers & Parties",
+                    "value": "734",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Business Supplies & Services",
+                    "value": "35",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Baby & Toddler",
+                    "value": "516",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Sports, Outdoors & Fitness",
+                    "value": "9",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Experiences",
+                    "value": "680",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Subscription Boxes & Services",
+                    "value": "1815",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Auto & Tires",
+                    "value": "731",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Banking & Finance Tools",
+                    "value": "1938",
+                    "valid": true
+                  }
+                },
+                {
+                  "itemData": {
+                    "name": "Digital Services & Streaming",
+                    "value": "1822",
+                    "valid": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
